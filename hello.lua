@@ -1,5 +1,7 @@
+#setting var
 local HELLO=1
 
+#simple if statement
 if HELLO==0 then
 	 print ("HELLO, WorlD!")
 elseif HELLO==1 then
