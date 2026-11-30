@@ -20,5 +20,7 @@ number = random.randint(1, 30)
 
 if number  in (1, 2, 24):
     print ("I'm a dad")
+elif number in(2, 4, 17):
+    print ("I'm your mother!")
 else:
     print ("Haha tricked ya!")
