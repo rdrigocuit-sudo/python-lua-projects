@@ -24,6 +24,6 @@ while True:
    
         break
     if tries >= 5:
-        print("sorry! you loose!")
+        print("sorry! you loose! You took too long {tries} tries!")
         
         break

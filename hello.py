@@ -1,11 +1,16 @@
+#CALL RANDOM
+import random
+
 #Variable
-HELLO=0
-HI=-1
+HELLO=int(input("pick a number(1 or 0)!:"))
+HI= int(input("pick a number (-1 or 1)!:"))
+ME=random.randint(1, 10)
 #if else statement
 if HELLO==1:
     print ("Hello,world!")
 elif HELLO==0:
     print ("I'm sad!")
+    print(ME)
 else:
     print ("I'm happy!")
     
@@ -14,9 +19,8 @@ if HI==-1:
 else:
     print ("you loose!")
     
-import random
 
-number = random.randint(1, 30)
+number = random.randint(1, 25)
 
 if number  in (1, 2, 24):
     print ("I'm a dad")
