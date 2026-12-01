@@ -31,7 +31,7 @@ elif HI == 3:
 else:
     print ("Tonight...we shall steal... DA MOOOOOOOOON!")
     print (HELLO)
-print ("Would you like to try again y/n?")
+
     
         
 if E == -1:
