@@ -12,7 +12,6 @@ while True:
     except ValueError:
         print ("Choose a number, bruv!")
         
-    
 while True:
     try:
         E = int(input("Choose(-1 or -2!)!"))
@@ -41,4 +40,7 @@ elif E == -2:
     print ("Hey, it's santa clause, wishing ya a merry christmas yall!")
 else:
     print("BANANAAAAAAA(In response to stealing the moon, that is)")
+       
+    
         
+input("Press Enter to exit")
